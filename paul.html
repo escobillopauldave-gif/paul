@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toyota Car Gallery</title>
+    <style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: #fff;
+        /* Animated gradient background */
+        background: linear-gradient(-45deg, #ff6b6b, #feca57, #48dbfb, #1dd1a1);
+        background-size: 400% 400%;
+        animation: gradientBG 12s ease infinite;
+    }
+
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    h1 {
+        color: #fff;
+        text-align: center;
+        margin: 20px 0;
+        font-size: 2.5rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 20px;
+        gap: 20px;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        backdrop-filter: blur(6px);
+        overflow: hidden;
+        width: 250px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+    }
+
+    .card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-bottom: 2px solid rgba(255,255,255,0.2);
+    }
+
+    .card p {
+        padding: 12px;
+        font-size: 0.95rem;
+        color: #fff;
+        text-align: center;
+    }
+
+    footer {
+        margin-top: 30px;
+        padding: 20px;
+        text-align: center;
+        background: rgba(0,0,0,0.6);
+        color: #fff;
+        font-size: 1rem;
+        border-top: 2px solid rgba(255,255,255,0.2);
+    }
+</style>
+</head>
+<body>
+    <h1>Toyota Car Gallery</h1>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="download (1).jfif" alt="Orange Pickup">
+            <p>Bold orange Toyota pickup, perfect for off-road and city drives.</p>
+        </div>
+
+        <div class="card">
+            <img src="hq720.jpg" alt="Toyota Sequoia GR Sport">
+            <p>Sporty Toyota Sequoia GR Sport with aggressive styling.</p>
+        </div>
+
+        <div class="card">
+            <img src="download.jfif" alt="Maroon SUV">
+            <p>Maroon Toyota SUV with a premium rugged look.</p>
+        </div>
+
+        <div class="card">
+            <img src="download (2).jfif" alt="Red Pickup">
+            <p>Red Toyota pickup with rugged bumpers for off-road adventures.</p>
+        </div>
+
+        <div class="card">
+            <img src="download (3).jfif" alt="White SUV">
+            <p>White Toyota SUV built for tough terrains and outdoor trips.</p>
+        </div>
+    </div>
+</body>
+</html>
